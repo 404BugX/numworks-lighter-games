@@ -1,0 +1,259 @@
+# NumPlay's launcher in French: the English text as in the source, a tab, the translation
+# (see tools/lang.py). The games' names and taglines come from games/games.json.
+# Based on the French of Gabriel (Mason363/NumPlay#31).
+Settings	Réglages
+Reset, uninstall, more	Effacer, supprimer, plus
+Classics	Classiques
+, 	, 
+ and more	 et plus
+Toolbox	Boîte à outils
+Examples	Exemples
+MATRICES	MATRICES
+Matrix	Matrice
+Results	Résultats
+Dimension	Dimension
+Determinant	Déterminant
+Trace	Trace
+Inverse	Inverse
+Not invertible	Non inversible
+Transpose	Transposée
+Identity matrix	Matrice identité
+Clear	Effacer
+Matrices	Matrices
+ KB	 Ko
+x,n,t key	touche x,n,t
+var key	touche var
+Toolbox key	touche Boîte à outils
+Pi key	touche Pi
+Square root key	touche racine carrée
+Menu: Examples	Menu : Exemples
+Konami code	Code Konami
+INSTALLED GAMES	JEUX INSTALLÉS
+Made with 	Fait avec 
+ for NumPlay	 pour NumPlay
+Reset	Effacer
+Uninstall	Supprimer
+Reset all games	Tout effacer
+Deletes the progress of every game	Efface la progression de tous les jeux
+Start as Matrices	Démarrer en Matrices
+A math app first; NumPlay opens in secret	D'abord une app de maths, NumPlay en secret
+Show a hint	Afficher un indice
+Matrices names the secret, small and gray	Matrices indique le secret, en petit et gris
+Secret way in	Accès secret
+Opens NumPlay from Matrices	Ouvre NumPlay depuis Matrices
+Your calculator's software doesn't allow apps to uninstall parts of themselves. Update it to Epsilon 21 or newer at my.numworks.com, then try again.	Le logiciel de ta calculatrice ne permet pas aux apps de supprimer une partie d'elles-mêmes. Mets-le à jour vers Epsilon 21 ou plus récent sur my.numworks.com, puis réessaie.
+The battery is too low to safely erase flash memory. Plug in your calculator, then try again.	La batterie est trop faible pour effacer la mémoire flash sans risque. Branche ta calculatrice, puis réessaie.
+Something went wrong while erasing. To be safe, reinstall NumPlay from my.numworks.com/apps.	Un problème est survenu pendant l'effacement. Par sécurité, réinstalle NumPlay depuis my.numworks.com/apps.
+Hold OK	Maintiens OK
+every game	tous les jeux
+Every game	Tous les jeux
+ was reset	 : progression effacée
+Its progress starts over.	Tout repart de zéro.
+OK	OK
+Reset 	Effacer 
+?	 ?
+This deletes the saved progress of 	Cela efface la progression de 
+: best scores, unlocked levels and settings. You can't undo this.	 : meilleurs scores, niveaux débloqués et réglages. C'est définitif.
+Games stay installed, and levels you made in an editor are kept.	Les jeux restent installés, et les niveaux créés dans un éditeur sont gardés.
+Cancel	Annuler
+ was uninstalled	 : supprimé
+ of flash memory freed	 de mémoire flash libérés
+Couldn't uninstall	Suppression impossible
+Uninstalling 	Suppression de 
+...	...
+Don't turn off your calculator.	N'éteins pas ta calculatrice.
+Uninstall 	Supprimer 
+This deletes 	Cela supprime 
+ and all of its saved progress. You can't undo this.	 et toute sa progression. C'est définitif.
+To play it again, reinstall NumPlay from my.numworks.com/apps. Your other games keep their progress.	Pour y rejouer, réinstalle NumPlay depuis my.numworks.com/apps. Tes autres jeux gardent leur progression.
+Crossy Road	Crossy Road
+Jump to the beat	Saute en rythme
+Hop, dodge, survive	Saute, esquive, survis
+Mine, craft, survive	Mine, fabrique, survis
+Drive, flip, finish	Conduis, fais des saltos, arrive
+Balatro	Balatro
+Poker hands, wild jokers	Mains de poker, jokers fous
+Buckshot Roulette	Buckshot Roulette
+You, the Dealer, one shotgun	Toi, le croupier, un fusil
+Block Blast	Block Blast
+Apotris	Apotris
+Fit the blocks, blast the lines	Place les blocs, fais sauter les lignes
+Suika Game	Suika Game
+Merge the fruit into a watermelon	Fusionne les fruits jusqu'à la pastèque
+Portal Returns	Portal Returns
+Think with portals	Pense avec les portails
+Tetris	Tetris
+Stack and clear lines	Empile et efface les lignes
+Thirteen ways to stack	Treize façons d'empiler
+Chrome Dino	Chrome Dino
+Jump, duck, survive	Saute, baisse-toi, survis
+Chess	Échecs
+Bots, puzzles, 2 players	Bots, problèmes, 2 joueurs
+Flappy Bird	Flappy Bird
+Flap through the pipes	Vole entre les tuyaux
+Core Ball	Core Ball
+Stick every ball to the spinning core	Plante chaque boule dans le noyau qui tourne
+Pac-Man	Pac-Man
+Eat dots, dodge ghosts	Mange les points, fuis les fantômes
+Snake	Snake
+Eat apples, grow long	Mange des pommes, grandis
+Connect Four	Puissance 4
+Four in a row wins	Quatre alignés pour gagner
+Solitaire	Solitaire
+The classic card game	Le jeu de cartes classique
+Slide, merge, reach 2048	Glisse, fusionne, atteins 2048
+Minesweeper	Démineur
+Clear the field, flag the mines	Déblaie le terrain, pose les drapeaux
+Block Breaker	Casse-briques
+Break every brick	Casse toutes les briques
+2 Players	2 joueurs
+Pong and more, side by side	Pong et plus, côte à côte
+Fill the grid, 1 to 9	Remplis la grille, de 1 à 9
+Ultimate Tic-Tac-Toe	Morpion ultime
+Tic-tac-toe in tic-tac-toe	Un morpion dans le morpion
+Backgrounds, clocks, timers	Fonds, horloges, minuteurs
+Stop the invasion, one cannon	Arrête l'invasion avec un seul canon
+Game Boy, NES and Sega games	Jeux Game Boy, NES et Sega
+# (names that stay as they are)
+NumDash	NumDash
+NumBlocks	NumBlocks
+NumDrive	NumDrive
+2048	2048
+NumVisuals	NumVisuals
+Space Invaders	Space Invaders
+Sudoku	Sudoku
+Retro-Go	Retro-Go
+# the games' credits
+Inspired by Minecraft, not affiliated with Mojang	Inspiré de Minecraft, sans lien avec Mojang
+By Tatone26, from All the Apps	Par Tatone26, tiré d'All the Apps
+Inspired by Tatone26's All the Apps	Inspiré d'All the Apps de Tatone26
+Based on 2048 by Gabriele Cirulli	D'après 2048 de Gabriele Cirulli
+Based on Apotris by akouzoukos	D'après Apotris d'akouzoukos
+Based on Block Blast! by Hungry Studio	D'après Block Blast! de Hungry Studio
+Based on Suika Game by Aladdin X	D'après Suika Game d'Aladdin X
+Based on Core Ball by Yang Hao	D'après Core Ball de Yang Hao
+Based on Space Invaders by Taito	D'après Space Invaders de Taito
+Based on Chrome's dinosaur game by Google	D'après le jeu du dinosaure de Chrome, de Google
+Based on Retro-Go by ducalex	D'après Retro-Go de ducalex
+# a game the RAM of the calculator's software is too small for
+Needs 	Il manque 
+ KB more memory	 Ko de mémoire
+Games missing: install NumPlay again	Jeux manquants : réinstallez NumPlay
+
+Sokoban	Sokoban
+Push every box home	Pousse chaque caisse à sa place
+Levels: Microban by David W. Skinner	Niveaux : Microban de David W. Skinner
+Tower Blocks	Tower Blocks
+Stack the blocks as high as you can	Empile les blocs le plus haut possible
+Based on Tower Blocks by Steve Gardner	D'après Tower Blocks de Steve Gardner
+# the other games (NumPlay Studio adds them)
+Meowdoku	Meowdoku
+One cat per row, column and color	Un chat par ligne, colonne et couleur
+Based on Meowdoku by Oakever Games	D'après Meowdoku d'Oakever Games
+Level Devil	Level Devil
+Run to the door	Cours jusqu'à la porte
+Based on Level Devil by Unept	D'après Level Devil d'Unept
+Mahjong	Mahjong
+Match free tiles, clear the board	Associe les tuiles libres, vide le plateau
+Layouts from KMahjongg	Dispositions de KMahjongg
+Snow Rider 3D	Snow Rider 3D
+Sled down the endless slope	Dévale la pente sans fin en traîneau
+Based on Snow Rider 3D	D'après Snow Rider 3D
+Doodle Jump	Doodle Jump
+Bounce as high as you can	Rebondis le plus haut possible
+Based on Doodle Jump by Lima Sky	D'après Doodle Jump de Lima Sky
+Dune	Dune
+Roll down the dunes and fly over the line	Dévale les dunes et vole au-dessus de la ligne
+Based on Dune! by Team Lava	D'après Dune! de Team Lava
+Jetpack Joyride	Jetpack Joyride
+Fly Barry through the lab	Fais voler Barry dans le labo
+Based on Jetpack Joyride by Halfbrick	D'après Jetpack Joyride de Halfbrick
+Hill Climb Racing	Hill Climb Racing
+Drive up, don't flip	Grimpe sans capoter
+Based on Hill Climb Racing by Fingersoft	D'après Hill Climb Racing de Fingersoft
+Rider	Rider
+Ride, flip, land on both wheels	Roule, fais des flips, atterris sur deux roues
+Inspired by Rider by Ketchapp	Inspiré de Rider de Ketchapp
+Mr Bullet	Mr Bullet
+Bounce the bullets, get the spies	Fais rebondir les balles, abats les espions
+Based on Mr Bullet by Lion Studios	D'après Mr Bullet de Lion Studios
+Cat Ninja	Cat Ninja
+Wall jumps, traps and 50 crystals	Sauts muraux, pièges et 50 cristaux
+Based on Cat Ninja by Richman Stewart	D'après Cat Ninja de Richman Stewart
+Donkey Kong	Donkey Kong
+Climb the girders and save Pauline	Grimpe les poutres et sauve Pauline
+Based on Donkey Kong by Nintendo	D'après Donkey Kong de Nintendo
+Moto X3M	Moto X3M
+Flip the bike, beat the clock	Fais des saltos, bats le chrono
+Based on Moto X3M by Madpuffers	D'après Moto X3M de Madpuffers
+Tomb of the Mask	Tomb of the Mask
+Dash through the tomb ahead of the lava	Fonce dans la tombe devant la lave
+Based on Tomb of the Mask by Playgendary	D'après Tomb of the Mask de Playgendary
+Flappy Dunk	Flappy Dunk
+Flap the ball down through every hoop	Fais tomber la balle dans chaque panier
+Based on Flappy Dunk by Voodoo	D'après Flappy Dunk de Voodoo
+UNO	UNO
+Match the cards, shout UNO	Associe les cartes, crie UNO
+Based on UNO by Mattel	D'après UNO de Mattel
+Friday Night Funkin'	Friday Night Funkin'
+Win the rap battles, note by note	Gagne les battles de rap, note après note
+Based on Friday Night Funkin' by the Funkin' Crew	D'après Friday Night Funkin' du Funkin' Crew
+Angry Birds	Angry Birds
+Fling the birds at the pigs	Lance les oiseaux sur les cochons
+Based on Angry Birds by Rovio	D'après Angry Birds de Rovio
+PolyTrack	PolyTrack
+Time trials on 17 low-poly tracks	Contre-la-montre sur 17 pistes low-poly
+Based on PolyTrack by Kodub	D'après PolyTrack de Kodub
+Bad Time Simulator	Bad Time Simulator
+Dodge Sans' 24 attacks	Esquive les 24 attaques de Sans
+Inspired by Bad Time Simulator by jcw87 and Undertale by Toby Fox	Inspiré de Bad Time Simulator de jcw87 et d'Undertale de Toby Fox
+Famidash	Famidash
+Geometry Dash for the NES: 173 levels	Geometry Dash pour la NES : 173 niveaux
+Based on Famidash by TFDSoft	D'après Famidash de TFDSoft
+circloO	circloO
+Roll the ball, grow the circle	Fais rouler la balle, agrandis le cercle
+Based on circloO by Florian van Strien	D'après circloO de Florian van Strien
+Sonic the Hedgehog	Sonic the Hedgehog
+Run through six zones	Traverse six zones à toute allure
+Based on the game by Sonic Team	D'après le jeu de Sonic Team
+Stickman Hook	Stickman Hook
+Swing from hook to hook	Balance-toi de crochet en crochet
+Based on Stickman Hook by Madbox	D'après Stickman Hook de Madbox
+The World's Hardest Game	The World's Hardest Game
+Dodge the dots, grab the coins	Évite les points, ramasse les pièces
+Based on The World's Hardest Game by Snubby Land	D'après The World's Hardest Game de Snubby Land
+Five Nights at Freddy's 3	Five Nights at Freddy's 3
+Survive Fazbear's Fright	Survis à Fazbear's Fright
+Based on the game by Scott Cawthon	D'après le jeu de Scott Cawthon
+Five Nights at Freddy's 4	Five Nights at Freddy's 4
+Survive the bedroom	Survis dans la chambre
+Five Nights at Freddy's 2	Five Nights at Freddy's 2
+Survive the new pizzeria	Survis dans la nouvelle pizzeria
+Five Nights at Freddy's	Five Nights at Freddy's
+Survive five nights	Survis cinq nuits
+FNAF World	FNAF World
+Battle through the world	Bats-toi à travers le monde
+Among Us	Among Us
+Find the Impostor, or be one	Trouve l'imposteur, ou sois-le
+Based on Among Us by Innersloth	D'après Among Us d'Innersloth
+Monkey Mart	Monkey Mart
+Run a grocery mart as a monkey	Tiens une épicerie dans la peau d'un singe
+Based on Monkey Mart by TinyDobbins	D'après Monkey Mart de TinyDobbins
+Clash Royale	Clash Royale
+Knock down the towers	Abats les tours
+Based on the game by Supercell	D'après le jeu de Supercell
+G-Switch 2	G-Switch 2
+Flip gravity at full speed	Inverse la gravité à toute vitesse
+Based on G-Switch 2 by Vasco Freitas	D'après G-Switch 2 de Vasco Freitas
+2 3 4 Players	2 3 4 Joueurs
+One key each, 14 party games	Une touche chacun, 14 jeux de groupe
+Inspired by 2 3 4 Player Games by JindoBlu	Inspiré de 2 3 4 Player Games de JindoBlu
+Celeste	Celeste
+Climb the mountain	Gravis la montagne
+Based on Celeste by Maddy Makes Games	D'après Celeste de Maddy Makes Games
+Temple Run	Temple Run
+Run from the temple, turn, jump, slide	Fuis le temple, tourne, saute, glisse
+Based on Temple Run by Imangi Studios	D'après Temple Run d'Imangi Studios
+Subway Surfers	Subway Surfers
+Dodge the trains	Évite les trains
+Based on Subway Surfers by SYBO and Kiloo	D'après Subway Surfers de SYBO et Kiloo

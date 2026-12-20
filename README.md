@@ -6,6 +6,7 @@ NumWorks calculator games, **made smaller** — same gameplay, lighter data.
 |---|---|
 | **Cookie Clicker** | 1 306 828 → 646 884 bytes (**−50.5 %**) |
 | **Hill Climb Racing** | 1 439 004 → 864 020 bytes (**−40.0 %**) |
+| **Dune** | 397 252 → 305 772 bytes (**−23.0 %**) |
 
 One folder per game. Each has its own `README.md`, its buildable source (the
 modified game plus the parts of NumPlay it needs), screenshots, and a ready-to-install
@@ -40,6 +41,8 @@ cookie-clicker/        Cookie Clicker (NumPlay port by Mason Chen)
   README.md  dist/  media/  games/  platform/  tools/
 hill-climb-racing/     Hill Climb Racing (NumPlay port by Mason Chen)
   README.md  dist/  media/  games/  platform/  launcher/  tools/
+dune/                  Dune (NumPlay game adapted by Bobydeluxe)
+  README.md  dist/  media/  games/  platform/  launcher/  tools/
 ```
 
 Each folder builds on its own: `cd <game>/games/<name> && make build`
@@ -49,7 +52,7 @@ Each folder builds on its own: `cd <game>/games/<name> && make build`
 
 GPL-3.0, see [LICENSE](LICENSE) and the fonts' licenses in [LICENSES](LICENSES/).
 
-Both games are NumPlay ports written in C by **Mason Chen** (`Mason363/NumPlay`,
-GPL-3.0). **Cookie Clicker** is by Orteil (DashNet); **Hill Climb Racing** is by
+The games come from NumPlay (GPL-3.0): Cookie Clicker and Hill Climb Racing are written
+in C by **Mason Chen** (`Mason363/NumPlay`), Dune is adapted by **Bobydeluxe**. **Cookie Clicker** is by Orteil (DashNet); **Hill Climb Racing** is by
 Fingersoft (its physics uses Box2D 2.2.1, zlib license). These are unofficial fan
 builds, not affiliated with the original authors.
