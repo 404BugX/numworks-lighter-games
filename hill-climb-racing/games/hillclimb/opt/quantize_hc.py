@@ -25,10 +25,51 @@ def kmeans(X, K, it=20, seed=0):
     lab = ((X[:, None, :] - C[None]) ** 2).sum(2).argmin(1)
     return C, lab
 
+
+def untile(blob):
+    """a tiled picture (8 x 8 tiles) -> the same picture with its indices as plain bytes"""
+    w, h, n, flags, ppm4, px4, py4, clear = struct.unpack_from("<HHHHHhhH", blob, 0)
+    p = 16 + 4 * n + (2 * n if flags & IMG_OPAQUE else 0)
+    box = b""
+    if flags & IMG_CROPPED:
+        box = blob[p:p + 4]
+        p += 4
+        cw, ch = box[2], box[3]
+    else:
+        cw, ch = w, h
+    d = memoryview(blob)[p:]
+    cols, rows = (cw + 7) // 8, (ch + 7) // 8
+    img = np.zeros((ch, cw), np.uint8)
+    tb = 2 * cols * rows
+    for ty in range(rows):
+        for tx in range(cols):
+            o = d[2 * (ty * cols + tx)] | (d[2 * (ty * cols + tx) + 1] << 8)
+            t = bytes(d[tb + o:])
+            nn = t[0]
+            tw, th = min(8, cw - tx * 8), min(8, ch - ty * 8)
+            if nn == 0:
+                vals = np.frombuffer(t, np.uint8, tw * th, 1).reshape(th, tw)
+            elif nn == 1:
+                vals = np.full((th, tw), t[1], np.uint8)
+            else:
+                pals = np.frombuffer(t, np.uint8, nn, 1)
+                bits = 1 if nn == 2 else 2 if nn <= 4 else 4
+                raw = np.frombuffer(t, np.uint8, -1, 1 + nn)
+                b = np.unpackbits(raw)[:tw * th * bits].reshape(tw * th, bits)
+                idx = (b * (1 << np.arange(bits - 1, -1, -1))).sum(1)
+                vals = pals[idx].reshape(th, tw)
+            img[ty * 8:ty * 8 + th, tx * 8:tx * 8 + tw] = vals
+    out = struct.pack("<HHHHHhhH", w, h, n, flags & ~IMG_TILED, ppm4, px4, py4, clear)
+    out += blob[16:16 + 4 * n]
+    if flags & IMG_OPAQUE:
+        out += blob[16 + 4 * n:16 + 4 * n + 2 * n]
+    return out + box + img.tobytes()
+
 def quant_pic(blob, idx_pic):
     w, h, n, flags, ppm4, px4, py4, clear = struct.unpack_from("<HHHHHhhH", blob, 0)
     if flags & IMG_TILED:
-        return blob, False
+        blob = untile(blob)
+        w, h, n, flags, ppm4, px4, py4, clear = struct.unpack_from("<HHHHHhhH", blob, 0)
     p = 16
     rgba = np.frombuffer(blob, np.uint8, 4 * n, p).reshape(n, 4).astype(np.int64)
     p += 4 * n

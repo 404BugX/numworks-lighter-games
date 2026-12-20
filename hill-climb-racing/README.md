@@ -1,16 +1,17 @@
 # Hill Climb Racing, lighter — a NumWorks build
 
-**`HillClimbRacing.nwa`: 1 439 004 → 864 020 bytes (−40.0 %).**
+**`HillClimbRacingLite.nwa`: 1 439 004 → 687 564 bytes (−52.2 %).**
 
 Hill Climb Racing on the NumWorks calculator: the same game, its pictures stored in
 2 bits and its palettes trimmed.
 
 | | upstream | this build |
 |---|---:|---:|
-| `src/data.bin` | 1 178 884 B | 603 900 B |
-| `HillClimbRacing.nwa` | 1 439 004 B | **864 020 B** |
+| `src/data.bin` | 1 178 884 B | 427 440 B |
+| `HillClimbRacingLite.nwa` | 1 439 004 B | **687 564 B** |
 
-Ready to install: [`dist/HillClimbRacing.nwa`](dist/HillClimbRacing.nwa)
+Ready to install: [`dist/HillClimbRacingLite.nwa`](dist/HillClimbRacingLite.nwa)
+(the app is named **Hill Climb Lite** in the calculator's menu)
 
 Before / after (same stage, same moment; emulator screenshots):
 
@@ -19,20 +20,21 @@ Before / after (same stage, same moment; emulator screenshots):
 
 ## What changed
 
-1. **Pictures in 4 colours, 2 bits per pixel.** All 128 non-tiled pictures (the
-   sprites, vehicles, grounds, skies, moon/planet…) are quantized to at most 4 colours
-   with `k-means` on RGB, alpha used as a hard mask (alpha < 96 is fully transparent,
-   so no halos or stray pixels in the holes). Each picture keeps its own palette and
-   its pixel indices are packed 4 to a byte. A new flag `IMG_P2` tells the drawing
-   code to read them so; `src/gfx.c` got the 2-bit path in `paint_blit`,
-   `paint_blit_cropped`, `paint_image` / `paint_image_cropped` (scaled and turned),
-   `paint_ground` and `paint_liquid`, and `src/run.c` in `make_sky`. Picture bytes:
-   1 050 792 → 475 808; the palettes went from 98 KB to about 3 KB.
+1. **Pictures in 4 colours, 2 bits per pixel.** All 160 pictures — the 128 plain
+   ones (sprites, vehicles, grounds, skies, moon/planet…) and the 32 tiled menu ones
+   (logo, vehicle and stage thumbnails, upgrade icons…) — are quantized to at most
+   4 colours with `k-means` on RGB, alpha used as a hard mask (alpha < 96 is fully
+   transparent, so no halos or stray pixels in the holes). Each picture keeps its
+   own palette and its pixel indices are packed 4 to a byte. A new flag `IMG_P2`
+   tells the drawing code to read them so; `src/gfx.c` got the 2-bit path in
+   `paint_blit`, `paint_blit_cropped`, `paint_image` / `paint_image_cropped`
+   (scaled and turned), `paint_ground` and `paint_liquid`, and `src/run.c` in
+   `make_sky` (the tiled pictures simply become plain 2-bit ones).
+   Picture bytes: 1 050 792 → 299 348; the palettes went from 98 KB to about 3 KB.
 2. **HUD widgets left as they were.** The gauges, needle, pedals, coin and fuel
    icons, the four upgrade icons, the locked/start badges and the in-world coins and
    fuel can keep all their colours (they are small, and 4 colours made them rough).
-3. **Untouched:** the 32 tiled menu pictures (244 KB, already tile-packed), the four
-   fonts (127 KB), the gameplay code and its numbers.
+3. **Untouched:** the four fonts (127 KB), the gameplay code and its numbers.
 
 Everything else is the upstream game: same physics (Box2D 2.2.1), same stages,
 vehicles, prices and saves.

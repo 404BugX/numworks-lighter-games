@@ -1,6 +1,6 @@
 # Cookie Clicker, lighter — a NumWorks build
 
-**`CookieClicker.nwa`: 1 306 828 → 646 884 bytes (−50.5 %).**
+**`CookieClickerLite.nwa`: 1 306 828 → 646 888 bytes (−50.5 %).**
 
 Cookie Clicker on the NumWorks calculator, keeping the game identical while taking
 half the space of the original port.
@@ -8,10 +8,11 @@ half the space of the original port.
 |                                  | upstream | this build |
 |----------------------------------|---------:|-----------:|
 | `data.bin`                        | 1 024 484 B | 364 528 B |
-| `CookieClicker.nwa`               | 1 306 828 B | **646 884 B** |
+| `CookieClickerLite.nwa`           | 1 306 828 B | **646 888 B** |
 | linked image (`nwa-bin --ram-length 133652`) | 1 185 544 B | 525 664 B |
 
-Ready to install: [`dist/CookieClicker.nwa`](dist/CookieClicker.nwa)
+Ready to install: [`dist/CookieClickerLite.nwa`](dist/CookieClickerLite.nwa)
+(the app is named **Cookie Clicker Lite** in the calculator's menu)
 
 Before / after (same moment in a fresh bakery, emulator screenshot):
 

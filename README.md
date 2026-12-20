@@ -4,9 +4,9 @@ NumWorks calculator games, **made smaller** — same gameplay, lighter data.
 
 | Game | Size before → after |
 |---|---|
-| **Cookie Clicker** | 1 306 828 → 646 884 bytes (**−50.5 %**) |
-| **Hill Climb Racing** | 1 439 004 → 864 020 bytes (**−40.0 %**) |
-| **Dune** | 397 252 → 305 772 bytes (**−23.0 %**) |
+| **Cookie Clicker Lite** | 1 306 828 → 646 888 bytes (**−50.5 %**) |
+| **Hill Climb Racing Lite** | 1 439 004 → 687 564 bytes (**−52.2 %**) |
+| **Dune Lite** | 397 252 → 305 776 bytes (**−23.0 %**) |
 
 One folder per game. Each has its own `README.md`, its buildable source (the
 modified game plus the parts of NumPlay it needs), screenshots, and a ready-to-install
@@ -29,6 +29,8 @@ in the pictures, the strings and the fonts. The levers, in order of return:
    the glow behind the cookie): drawn by a few lines of code instead of stored.
 5. Fonts and gameplay tables are kept as they are, and the code is only touched to
    read the lighter formats.
+
+The apps are named **... Lite** in the calculator's menu, so they stand next to the originals.
 
 We try to stay as faithful as possible. The compression can be felt a little on the
 pictures (fewer shades, softer edges after quantization), but it never affects how

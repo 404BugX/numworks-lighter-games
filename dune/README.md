@@ -1,6 +1,6 @@
 # Dune, lighter — a NumWorks build
 
-**`Dune.nwa`: 397 252 → 305 772 bytes (−23.0 %).**
+**`DuneLite.nwa`: 397 252 → 305 776 bytes (−23.0 %).**
 
 Dune on the NumWorks calculator: the same game, its pictures stored in 4 colours
 instead of 16 and re-run-length-encoded.
@@ -8,9 +8,10 @@ instead of 16 and re-run-length-encoded.
 | | upstream | this build |
 |---|---:|---:|
 | `dn_rle` pictures (pixels, runs, palettes) | 223 559 B | 132 086 B |
-| `Dune.nwa` (our build, same toolchain) | 397 252 B | **305 772 B** |
+| `DuneLite.nwa` (our build, same toolchain) | 397 252 B | **305 776 B** |
 
-Ready to install: [`dist/Dune.nwa`](dist/Dune.nwa)
+Ready to install: [`dist/DuneLite.nwa`](dist/DuneLite.nwa)
+(the app is named **Dune Lite** in the calculator's menu)
 
 Before / after (same moment on the first dune; emulator screenshots):
 
