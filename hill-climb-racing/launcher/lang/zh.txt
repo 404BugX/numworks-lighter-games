@@ -1,0 +1,255 @@
+# NumPlay's launcher in Chinese: the English text as in the source, a tab, the translation
+# (see tools/lang.py). The games' names and taglines come from games/games.json.
+Settings	设置
+Reset, uninstall, more	重置、卸载及更多
+Classics	经典游戏
+, 	、
+ and more	等
+Toolbox	工具箱
+Examples	示例
+MATRICES	矩阵
+Matrix	矩阵
+Results	结果
+Dimension	维数
+Determinant	行列式
+Trace	迹
+Inverse	逆矩阵
+Not invertible	不可逆
+Transpose	转置
+Identity matrix	单位矩阵
+Clear	清除
+Matrices	矩阵
+ KB	 KB
+x,n,t key	x,n,t 键
+var key	var 键
+Toolbox key	工具箱键
+Pi key	π 键
+Square root key	根号键
+Menu: Examples	菜单：示例
+Konami code	科乐美秘技
+INSTALLED GAMES	已安装的游戏
+Made with 	用
+ for NumPlay	为 NumPlay 打造
+Reset	重置
+Uninstall	卸载
+Reset all games	重置所有游戏
+Deletes the progress of every game	删除所有游戏的进度
+Start as Matrices	以“矩阵”启动
+A math app first; NumPlay opens in secret	先显示数学应用，再秘密打开 NumPlay
+Show a hint	显示提示
+Matrices names the secret, small and gray	“矩阵”以灰色小字提示暗号
+Secret way in	秘密入口
+Opens NumPlay from Matrices	从“矩阵”打开 NumPlay
+Your calculator's software doesn't allow apps to uninstall parts of themselves. Update it to Epsilon 21 or newer at my.numworks.com, then try again.	你的计算器系统不允许应用卸载自身的一部分。请在 my.numworks.com 将系统更新到 Epsilon 21 或更高版本，然后重试。
+The battery is too low to safely erase flash memory. Plug in your calculator, then try again.	电量过低，无法安全擦除闪存。请给计算器充电，然后重试。
+Something went wrong while erasing. To be safe, reinstall NumPlay from my.numworks.com/apps.	擦除时出错。为安全起见，请在 my.numworks.com/apps 重新安装 NumPlay。
+Hold OK	按住 OK
+every game	所有游戏
+Every game	所有游戏
+ was reset	已重置
+Its progress starts over.	进度将从头开始。
+OK	确定
+Reset 	重置
+?	？
+This deletes the saved progress of 	这将删除
+: best scores, unlocked levels and settings. You can't undo this.	的存档：最高分、已解锁的关卡和设置。此操作无法撤销。
+Games stay installed, and levels you made in an editor are kept.	游戏仍会保留，你在编辑器中制作的关卡也会保留。
+Cancel	取消
+ was uninstalled	已卸载
+ of flash memory freed	 闪存已释放
+Couldn't uninstall	无法卸载
+Uninstalling 	正在卸载
+...	……
+Don't turn off your calculator.	请勿关闭计算器。
+Uninstall 	卸载
+This deletes 	这将删除
+ and all of its saved progress. You can't undo this.	及其所有存档。此操作无法撤销。
+To play it again, reinstall NumPlay from my.numworks.com/apps. Your other games keep their progress.	如需再次游玩，请在 my.numworks.com/apps 重新安装 NumPlay。其他游戏的进度会保留。
+Crossy Road	天天过马路
+Jump to the beat	踩着节拍跳跃
+Hop, dodge, survive	跳跃、闪避、活下去
+Mine, craft, survive	挖矿、合成、生存
+Drive, flip, finish	驾驶、翻转、冲线
+Balatro	小丑牌
+Poker hands, wild jokers	扑克牌型，狂野小丑
+Buckshot Roulette	恶魔轮盘
+You, the Dealer, one shotgun	你、庄家、一把霰弹枪
+Block Blast	方块爆破
+Apotris	Apotris
+Fit the blocks, blast the lines	摆放方块，消除整行
+Suika Game	西瓜游戏
+Merge the fruit into a watermelon	合成水果，直到大西瓜
+Portal Returns	传送门归来
+Think with portals	用传送门思考
+Tetris	俄罗斯方块
+Stack and clear lines	堆叠并消除行
+Thirteen ways to stack	十三种堆叠玩法
+Chrome Dino	Chrome 小恐龙
+Jump, duck, survive	跳跃、蹲下、活下去
+Chess	国际象棋
+Bots, puzzles, 2 players	电脑对手、谜题、双人对战
+Flappy Bird	笨鸟先飞
+Flap through the pipes	拍着翅膀穿过水管
+Core Ball	酷啵
+Stick every ball to the spinning core	把每个球都插到旋转的核心上
+Pac-Man	吃豆人
+Eat dots, dodge ghosts	吃豆子，躲幽灵
+Snake	贪吃蛇
+Eat apples, grow long	吃苹果，越长越长
+Connect Four	四子棋
+Four in a row wins	四子连线即获胜
+Solitaire	纸牌接龙
+The classic card game	经典纸牌游戏
+Slide, merge, reach 2048	滑动、合并、达到 2048
+Minesweeper	扫雷
+Clear the field, flag the mines	清理雷区，标出地雷
+Block Breaker	打砖块
+Break every brick	打碎每一块砖
+2 Players	双人对战
+Pong and more, side by side	Pong 等游戏，两人并肩玩
+Sudoku	数独
+Fill the grid, 1 to 9	填满九宫格，1 到 9
+Ultimate Tic-Tac-Toe	终极井字棋
+Tic-tac-toe in tic-tac-toe	井字棋里的井字棋
+Backgrounds, clocks, timers	背景、时钟、计时器
+Space Invaders	太空侵略者
+Stop the invasion, one cannon	一门大炮，挡住入侵
+Game Boy, NES and Sega games	Game Boy、NES 和 Sega 游戏
+# (names that stay as they are)
+NumDash	NumDash
+NumBlocks	NumBlocks
+NumDrive	NumDrive
+2048	2048
+NumVisuals	NumVisuals
+Retro-Go	Retro-Go
+# the games' credits
+Inspired by Minecraft, not affiliated with Mojang	灵感来自《我的世界》，与 Mojang 无关
+By Tatone26, from All the Apps	作者 Tatone26，出自 All the Apps
+Inspired by Tatone26's All the Apps	灵感来自 Tatone26 的 All the Apps
+Based on 2048 by Gabriele Cirulli	改编自 Gabriele Cirulli 的 2048
+Based on Apotris by akouzoukos	改编自 akouzoukos 的 Apotris
+Based on Block Blast! by Hungry Studio	改编自 Hungry Studio 的 Block Blast!
+Based on Suika Game by Aladdin X	改编自 Aladdin X 的西瓜游戏
+Based on Core Ball by Yang Hao	改编自随机（Yang Hao）的酷啵
+Based on Space Invaders by Taito	改编自 Taito 的 Space Invaders
+Based on Chrome's dinosaur game by Google	改编自 Google Chrome 的小恐龙游戏
+Based on Retro-Go by ducalex	改编自 ducalex 的 Retro-Go
+# a game the RAM of the calculator's software is too small for
+Needs 	内存还差 
+ KB more memory	 KB
+Games missing: install NumPlay again	游戏缺失：请重新安装 NumPlay
+
+Sokoban	推箱子
+Push every box home	把每个箱子推到位
+Levels: Microban by David W. Skinner	关卡：David W. Skinner 的 Microban
+Tower Blocks	Tower Blocks
+Stack the blocks as high as you can	把方块堆得越高越好
+Based on Tower Blocks by Steve Gardner	改编自 Steve Gardner 的 Tower Blocks
+# the other games (NumPlay Studio adds them)
+Meowdoku	Meowdoku
+One cat per row, column and color	每行、每列、每种颜色各一只猫
+Based on Meowdoku by Oakever Games	改编自 Oakever Games 的 Meowdoku
+Level Devil	Level Devil
+Run to the door	冲到门口
+Based on Level Devil by Unept	改编自 Unept 的 Level Devil
+Mahjong	麻将接龙
+Match free tiles, clear the board	配对自由牌，清空牌桌
+Layouts from KMahjongg	布局来自 KMahjongg
+Snow Rider 3D	Snow Rider 3D
+Sled down the endless slope	乘雪橇冲下无尽的雪坡
+Based on Snow Rider 3D	改编自 Snow Rider 3D
+Doodle Jump	Doodle Jump
+Bounce as high as you can	能跳多高就跳多高
+Based on Doodle Jump by Lima Sky	改编自 Lima Sky 的 Doodle Jump
+Dune	Dune
+Roll down the dunes and fly over the line	滚下沙丘，飞越那条线
+Based on Dune! by Team Lava	改编自 Team Lava 的 Dune!
+Jetpack Joyride	Jetpack Joyride
+Fly Barry through the lab	带着 Barry 飞越实验室
+Based on Jetpack Joyride by Halfbrick	改编自 Halfbrick 的 Jetpack Joyride
+Hill Climb Racing	Hill Climb Racing
+Drive up, don't flip	往上开，别翻车
+Based on Hill Climb Racing by Fingersoft	改编自 Fingersoft 的 Hill Climb Racing
+Rider	Rider
+Ride, flip, land on both wheels	骑行、空翻、双轮着地
+Inspired by Rider by Ketchapp	灵感来自 Ketchapp 的 Rider
+Mr Bullet	Mr Bullet
+Bounce the bullets, get the spies	让子弹反弹，干掉间谍
+Based on Mr Bullet by Lion Studios	改编自 Lion Studios 的 Mr Bullet
+Cat Ninja	Cat Ninja
+Wall jumps, traps and 50 crystals	蹬墙跳、陷阱和50颗水晶
+Based on Cat Ninja by Richman Stewart	改编自 Richman Stewart 的 Cat Ninja
+Donkey Kong	大金刚
+Climb the girders and save Pauline	爬上钢梁，救出宝琳
+Based on Donkey Kong by Nintendo	改编自任天堂的《大金刚》
+Moto X3M	Moto X3M
+Flip the bike, beat the clock	空翻摩托，挑战时间
+Based on Moto X3M by Madpuffers	改编自 Madpuffers 的 Moto X3M
+Tomb of the Mask	Tomb of the Mask
+Dash through the tomb ahead of the lava	在岩浆追上之前冲过古墓
+Based on Tomb of the Mask by Playgendary	改编自 Playgendary 的 Tomb of the Mask
+Flappy Dunk	Flappy Dunk
+Flap the ball down through every hoop	扇动翅膀，让球穿过每个篮圈
+Based on Flappy Dunk by Voodoo	改编自 Voodoo 的 Flappy Dunk
+UNO	UNO
+Match the cards, shout UNO	出相配的牌，大喊 UNO
+Based on UNO by Mattel	改编自 Mattel 的 UNO
+Friday Night Funkin'	Friday Night Funkin'
+Win the rap battles, note by note	一个音符一个音符地赢下说唱对决
+Based on Friday Night Funkin' by the Funkin' Crew	改编自 Funkin' Crew 的 Friday Night Funkin'
+Angry Birds	愤怒的小鸟
+Fling the birds at the pigs	把小鸟弹向猪
+Based on Angry Birds by Rovio	改编自 Rovio 的《愤怒的小鸟》
+PolyTrack	PolyTrack
+Time trials on 17 low-poly tracks	在 17 条低多边形赛道上计时赛
+Based on PolyTrack by Kodub	改编自 Kodub 的 PolyTrack
+Bad Time Simulator	Bad Time Simulator
+Dodge Sans' 24 attacks	躲开 Sans 的 24 次攻击
+Inspired by Bad Time Simulator by jcw87 and Undertale by Toby Fox	灵感来自 jcw87 的 Bad Time Simulator 和 Toby Fox 的 Undertale
+Famidash	Famidash
+Geometry Dash for the NES: 173 levels	NES 版 Geometry Dash：173 个关卡
+Based on Famidash by TFDSoft	改编自 TFDSoft 的 Famidash
+circloO	circloO
+Roll the ball, grow the circle	滚动小球，让圆圈变大
+Based on circloO by Florian van Strien	改编自 Florian van Strien 的 circloO
+Sonic the Hedgehog	刺猬索尼克
+Run through six zones	冲过六个区域
+Based on the game by Sonic Team	改编自 Sonic Team 的《刺猬索尼克》
+Stickman Hook	Stickman Hook
+Swing from hook to hook	在钩子之间荡来荡去
+Based on Stickman Hook by Madbox	改编自 Madbox 的 Stickman Hook
+The World's Hardest Game	世界上最难的游戏
+Dodge the dots, grab the coins	躲开圆点，收集金币
+Based on The World's Hardest Game by Snubby Land	改编自 Snubby Land 的《世界上最难的游戏》
+Five Nights at Freddy's 3	Five Nights at Freddy's 3
+Survive Fazbear's Fright	在 Fazbear's Fright 活下来
+Based on the game by Scott Cawthon	改编自 Scott Cawthon 的游戏
+Five Nights at Freddy's 4	Five Nights at Freddy's 4
+Survive the bedroom	在卧室里活下来
+Five Nights at Freddy's 2	Five Nights at Freddy's 2
+Survive the new pizzeria	在新披萨店里活下来
+Five Nights at Freddy's	Five Nights at Freddy's
+Survive five nights	熬过五个夜晚
+FNAF World	FNAF World
+Battle through the world	一路战斗，穿越世界
+Among Us	Among Us
+Find the Impostor, or be one	找出内鬼，或成为内鬼
+Based on Among Us by Innersloth	改编自 Innersloth 的 Among Us
+Monkey Mart	Monkey Mart
+Run a grocery mart as a monkey	当一只猴子，经营一家超市
+Based on Monkey Mart by TinyDobbins	改编自 TinyDobbins 的 Monkey Mart
+Clash Royale	皇室战争
+Knock down the towers	摧毁防御塔
+Based on the game by Supercell	改编自 Supercell 的游戏
+G-Switch 2	G-Switch 2
+Flip gravity at full speed	全速翻转重力
+Based on G-Switch 2 by Vasco Freitas	改编自 Vasco Freitas 的 G-Switch 2
+2 3 4 Players	2 3 4 人游戏
+One key each, 14 party games	每人一个键，14 款派对游戏
+Inspired by 2 3 4 Player Games by JindoBlu	灵感来自 JindoBlu 的 2 3 4 Player Games
+Temple Run	Temple Run
+Run from the temple, turn, jump, slide	从神庙逃出，转弯、跳跃、滑铲
+Based on Temple Run by Imangi Studios	改编自 Imangi Studios 的 Temple Run
+Subway Surfers	Subway Surfers
+Dodge the trains	躲开火车
+Based on Subway Surfers by SYBO and Kiloo	改编自 SYBO 和 Kiloo 的 Subway Surfers

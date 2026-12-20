@@ -1,65 +1,55 @@
-# Cookie Clicker, lighter — a NumWorks build
+# NumWorks Lighter Games
 
-Cookie Clicker on the NumWorks calculator, keeping the game identical while taking
-half the space of the original port.
+NumWorks calculator games, **made smaller** — same gameplay, lighter data.
 
-|                                  | upstream | this build |
-|----------------------------------|---------:|-----------:|
-| `data.bin`                        | 1 024 484 B | 364 528 B |
-| `CookieClicker.nwa`               | 1 306 828 B | **646 884 B** |
-| linked image (`nwa-bin --ram-length 133652`) | 1 185 544 B | 525 664 B |
+| Game | Size before → after |
+|---|---|
+| **Cookie Clicker** | 1 306 828 → 646 884 bytes (**−50.5 %**) |
+| **Hill Climb Racing** | 1 439 004 → 864 020 bytes (**−40.0 %**) |
 
-Ready to install: [`dist/CookieClicker.nwa`](dist/CookieClicker.nwa)
+One folder per game. Each has its own `README.md`, its buildable source (the
+modified game plus the parts of NumPlay it needs), screenshots, and a ready-to-install
+`.nwa` in `dist/`. The Releases page carries the built files (tag `v1.0`).
 
-Before / after (same moment in a fresh bakery, emulator screenshot):
+## How the games are made lighter
 
-![before](media/before.png)
-![after](media/after.png)
+Every game keeps its original gameplay code and tables; the weight is almost always
+in the pictures, the strings and the fonts. The levers, in order of return:
 
-## What changed
+1. **Pictures to 4 colours, 2 bits per pixel** (biggest win). Each picture keeps its
+   own small palette, and the pixel indices are packed 4 to a byte in `data.bin`.
+   The drawing code gets a 2-bit path (`IMG_P2`). Images that are pure UI/HUD widgets
+   (gauges, pedals, coin icons…) are left untouched when 4 colours would make them
+   rough.
+2. **Palettes trimmed.** Palettes of 200+ RGBA + RGB565 entries become 4 entries.
+3. **Flavour text removed** when it has no effect on play (quotes, news ticker…);
+   numbers, effect descriptions and names stay.
+4. **Procedural backgrounds** for the big full-screen pictures (walls, skies, stars,
+   the glow behind the cookie): drawn by a few lines of code instead of stored.
+5. Fonts and gameplay tables are kept as they are, and the code is only touched to
+   read the lighter formats.
 
-1. **Pictures in 2 bits (4 colours).** Every one of the 1 556 pictures is quantized
-   to at most 4 colours — its own palette (peaked as RGB565 + alpha) — and stored in
-   a new **P2** format (2 bits per pixel). `src/gfx.c` got the 2-bit path (`index_at`,
-   `row`, `unpack`), `tools/pictures.py` writes and reads it. The picture data went
-   from 639 KB to 133 KB.
-2. **No flavour text.** Removed the upgrade quotes (102 KB), the news ticker lines
-   (41 KB) and the achievement quotes (4 KB): 147 KB of strings, the text block is
-   227 KB → 81 KB. Numbers, effect descriptions, names and all tables are untouched.
-3. **Procedural backgrounds.** The big full-screen pictures are drawn by code
-   instead of being stored: the blue tiled wall, the falling cookies (3 densities),
-   the ascension screen's stars, and the glow behind the cookie (white / gold / red).
-   Their pixels were removed from `data.bin`.
-4. **The big cookie** is quantized to 3 colours (chips, dough, light) so it keeps its
-   look instead of turning into a flat disc.
+We try to stay as faithful as possible. The compression can be felt a little on the
+pictures (fewer shades, softer edges after quantization), but it never affects how
+the games play: controls, physics, numbers, saves and screens are the same.
 
-Everything else is the upstream game: same gameplay, same numbers, same fonts.
+## Folder layout
 
-## Build
+```
+cookie-clicker/        Cookie Clicker (NumPlay port by Mason Chen)
+  README.md  dist/  media/  games/  platform/  tools/
+hill-climb-racing/     Hill Climb Racing (NumPlay port by Mason Chen)
+  README.md  dist/  media/  games/  platform/  launcher/  tools/
+```
 
-Needs `arm-none-eabi-gcc` (with newlib) on the PATH (`TOOLCHAIN=` also works) and
-Node for `nwlink`:
+Each folder builds on its own: `cd <game>/games/<name> && make build`
+(`arm-none-eabi-gcc` + Node `nwlink`, as upstream).
 
-    cd games/cookieclicker
-    make build            # -> output/cookieclicker.nwa
+## License and credits
 
-Rebuild `src/data.bin` from the original one (`opt/original/data.*`, as shipped upstream):
+GPL-3.0, see [LICENSE](LICENSE) and the fonts' licenses in [LICENSES](LICENSES/).
 
-    cd games/cookieclicker
-    cp opt/original/data.* src/
-    python3 opt/quantize_relayout.py        # -> opt/out/  (4-colour pictures, cookie, blanks)
-    python3 opt/drop_texts.py opt/out opt/out2
-    cp opt/out2/data.* src/
-    make build
-
-`quantize_relayout.py` needs Python 3 with NumPy and Pillow.
-
-## Credits and license
-
-Based on **Cookie Clicker**, the NumPlay game written in C by Mason Chen
-(`games/cookieclicker` in Mason363/NumPlay), which is GPL-3.0.
-Cookie Clicker is by **Orteil** (DashNet) and Opti; the game's numbers, texts and
-pictures are its own (version 2.058). Not affiliated with Orteil or DashNet.
-
-This repository is licensed under the GNU GPL v3, see [LICENSE](LICENSE) — the
-fonts' licenses are in [LICENSES](LICENSES/).
+Both games are NumPlay ports written in C by **Mason Chen** (`Mason363/NumPlay`,
+GPL-3.0). **Cookie Clicker** is by Orteil (DashNet); **Hill Climb Racing** is by
+Fingersoft (its physics uses Box2D 2.2.1, zlib license). These are unofficial fan
+builds, not affiliated with the original authors.

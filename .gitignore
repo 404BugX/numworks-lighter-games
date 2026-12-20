@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 .DS_Store
-games/cookieclicker/output/
-games/cookieclicker/opt/out/
-games/cookieclicker/opt/out2/
+*/games/*/output/
+*/games/*/build/
+*/games/*/opt/out/
+*/games/*/opt/out2/
